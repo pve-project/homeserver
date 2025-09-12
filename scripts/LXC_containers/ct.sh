@@ -1,4 +1,5 @@
-´´´bash
+``` bash
+
 #!/bin/bash
 
 # -------------script para la creacion de contenedortes debian(En este caso con el servicio NGINX)-----------------
@@ -91,4 +92,5 @@ pct exec $CT_ID -- systemctl start nginx
 echo
 echo -e "Contenedor ${CIAN}$CT_NAME ($CT_ID) ${NC}creado e iniciado en ${CIAN}$IP"
 echo -e "Instalado Nginx y Certbot. Ahora puedes configurar tus proxies inversos.$NC"
-´´´
+
+```
